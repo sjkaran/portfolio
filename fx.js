@@ -39,7 +39,7 @@
   function applyTheme(t, persist) {
     root.setAttribute('data-theme', t);
     const meta = $('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', t === 'light' ? '#F6F0DF' : '#05100C');
+    if (meta) meta.setAttribute('content', '#000000');
     const btn = $('#theme-toggle');
     if (btn) {
       btn.setAttribute('aria-pressed', String(t === 'light'));
@@ -67,7 +67,7 @@
     doc.body.insertBefore(cv, $('.wall-light') ? $('.wall-light').nextSibling : doc.body.firstChild);
     const ctx = cv.getContext('2d');
     const LINK = 135, MOUSE_R = 170;
-    let w = 0, h = 0, dpr = 1, pts = [], rgb = '212,175,55', raf = 0;
+    let w = 0, h = 0, dpr = 1, pts = [], rgb = '201,190,160', raf = 0;
     const mouse = { x: -9999, y: -9999, on: false };
 
     function recolor() {
@@ -225,7 +225,7 @@
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
     host.appendChild(cv);
     const ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const palette = ['#D4AF37', '#F2DE9B', '#F7E7CE', '#1A8A5E', '#0F5A3C', '#4F6BFF', '#E0482B'];
+    const palette = ['#F0C947', '#F3E9CF', '#F5F2EA', '#FFFFFF', '#A8872A', '#F3D77A'];
     const n = count || 90;
     const bits = Array.from({ length: n }, () => {
       const a = -Math.PI / 2 + (Math.random() - .5) * 2.3, s = 5 + Math.random() * 8;

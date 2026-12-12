@@ -7,8 +7,8 @@
   <title>Shubhrajit Karan — The Gallery of Code</title>
   <meta name="description" content="Shubhrajit Karan — Python / AI-ML developer. A gallery of masterpieces re-painted in code." />
   <meta name="author" content="Shubhrajit Karan" />
-  <meta name="theme-color" content="#05100C" />
-  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="color-scheme" content="dark" />
   <link rel="canonical" href="https://sjkaran.github.io/portfolio/" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
@@ -20,20 +20,10 @@
   <meta name="twitter:title" content="Shubhrajit Karan — The Gallery of Code" />
   <meta name="twitter:description" content="Python / AI-ML developer. A gallery of masterpieces re-painted in code." />
 
-  <!-- Apply the saved theme before first paint (no flash). Default: dark. -->
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('gallery-theme');
-        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-      } catch (e) {}
-    })();
-  </script>
-
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=2" />
+  <link rel="stylesheet" href="style.css?v=3" />
 </head>
 
 <body>
@@ -50,10 +40,6 @@
         <a href="#gallery">Gallery</a>
         <a href="#gallery" data-jump="contact">Contact</a>
       </nav>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
-        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
-        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8Z"/></svg>
-      </button>
     </div>
   </header>
 
@@ -110,6 +96,6 @@
 
   <script src="paintings.js"></script>
   <script src="script.js"></script>
-  <script src="fx.js?v=2"></script>
+  <script src="fx.js?v=3"></script>
 </body>
 </html>
